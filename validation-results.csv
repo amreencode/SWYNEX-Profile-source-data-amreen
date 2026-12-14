@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid dataset accepted,ACCEPTED: Valid dataset,PASS,Colab output: T01 accepted
+T02,Missing or empty input,Empty dataset rejected,REJECTED: Empty dataset,PASS,Colab output: T02 rejected
+T03,Constraint violation,Duplicate event ID rejected,REJECTED: Duplicate event ID,PASS,Colab output: T03 rejected
